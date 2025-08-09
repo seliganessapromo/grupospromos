@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Grupos de Promoções 💖</title>
+  <style>
+    :root{--accent:#ff3e96;--bg:#fff8fb;--text:#222}
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial; background:var(--bg); color:var(--text); margin:0; padding:20px; -webkit-font-smoothing:antialiased;}
+    .card{max-width:760px;margin:0 auto;background:#fff;border-radius:14px;padding:18px;box-shadow:0 6px 18px rgba(0,0,0,0.06)}
+    h1{margin:6px 0 8px;font-size:22px;color:var(--accent)}
+    p.lead{margin:0 0 14px;font-size:15px;color:#333}
+    .btn{display:block;margin:12px auto;padding:14px 18px;background:var(--accent);color:#fff;text-decoration:none;border-radius:10px;font-weight:600;max-width:360px;text-align:center}
+    .btn:active{transform:translateY(1px)}
+    .links{display:flex;flex-direction:column;gap:10px;margin-top:10px}
+    .copy-row{display:flex;gap:8px;align-items:center;justify-content:center;margin:8px 0;flex-wrap:wrap}
+    code.invite{background:#f4f4f4;padding:8px;border-radius:8px;font-size:14px}
+    button.copy{padding:10px 12px;border-radius:8px;border:0;background:#ececec;font-weight:600;cursor:pointer}
+    .hint{font-size:13px;color:#555;margin-top:12px}
+    .small{font-size:12px;color:#666;margin-top:8px;text-align:center}
+    footer{font-size:12px;text-align:center;color:#888;margin-top:14px}
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>💖 Entre para os Grupos de Promoções</h1>
+    <p class="lead">Escolha o grupo que você quer entrar. Se o TikTok abrir a App Store por engano, use o botão <strong>Copiar</strong> abaixo e cole no WhatsApp ou abra o link no navegador.</p>
+
+    <div class="links" role="navigation" aria-label="Links principais">
+      <a class="btn" href="https://chat.whatsapp.com/GoYRzCj9OanBN99dFKtUHl" target="_blank" rel="noopener noreferrer">Entrar — Grupo Promos BELEZA</a>
+      <a class="btn" href="https://chat.whatsapp.com/HcXXeNyEzTw49WrG9pLyxr" target="_blank" rel="noopener noreferrer">Entrar — Grupo Promos GERAL</a>
+      <a class="btn" href="https://chat.whatsapp.com/KIJmWJr6LiP4WGLdWljRkE" target="_blank" rel="noopener noreferrer">Entrar — Grupo Promos RELÂMPAGO</a>
+    </div>
+
+    <hr style="margin:16px 0;border:none;border-top:1px solid #eee"/>
+
+    <h2 style="font-size:16px;margin:0 0 8px">Se o botão não abrir o WhatsApp:</h2>
+    <div class="copy-row">
+      <code id="link1" class="invite">https://chat.whatsapp.com/GoYRzCj9OanBN99dFKtUHl</code>
+      <button class="copy" onclick="copyText('link1')">Copiar Grupo BELEZA</button>
+    </div>
+
+    <div class="copy-row">
+      <code id="link2" class="invite">https://chat.whatsapp.com/HcXXeNyEzTw49WrG9pLyxr</code>
+      <button class="copy" onclick="copyText('link2')">Copiar Grupo GERAL</button>
+    </div>
+
+    <div class="copy-row">
+      <code id="link3" class="invite">https://chat.whatsapp.com/KIJmWJr6LiP4WGLdWljRkE</code>
+      <button class="copy" onclick="copyText('link3')">Copiar Grupo RELÂMPAGO</button>
+    </div>
+
+    <p class="hint">Dica rápida: se ao clicar o TikTok abrir a App Store, toque nos 3 pontos do canto superior direito da janela do navegador interno e escolha <strong>Abrir no navegador</strong> ou copie o link e cole diretamente no campo de busca do navegador/WhatsApp.</p>
+
+    <p class="small">Testado para abrir em WhatsApp app e web. Se precisar, segure o botão de copiar e cole no campo de conversa do WhatsApp.</p>
+    <footer>Feito por Maria — compartilhe com suas amigas 💖</footer>
+  </div>
+
+  <script>
+    function copyText(id) {
+      var text = document.getElementById(id).innerText;
+      if (!text) return;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(function(){ alert('Link copiado! Abra o WhatsApp e cole para entrar.'); }).catch(function(){ prompt('Copie este link manualmente:', text); });
+      } else {
+        prompt('Copie este link:', text);
+      }
+    }
+  </script>
+</body>
+</html>
